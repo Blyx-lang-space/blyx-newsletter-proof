@@ -1,0 +1,38 @@
+use std::cli;
+use vendor::newsletter_proof::newsletter_proof;
+
+fn main() {
+    let mut state = newsletter_proof_start();
+    state = newsletter_proof_step(state, "render", 1.0);
+    println!(newsletter_proof_command(state));
+    state = newsletter_proof_step(state, "confirm", 1.0);
+    println!(newsletter_proof_command(state));
+    state = newsletter_proof_step(state, "edit", 2.0);
+    println!(newsletter_proof_command(state));
+    state = newsletter_proof_step(state, "dispatch", 1.0);
+    println!(newsletter_proof_command(state));
+    state = newsletter_proof_step(state, "confirm", 2.0);
+    println!(newsletter_proof_command(state));
+    state = newsletter_proof_step(state, "dispatch", 2.0);
+    println!(newsletter_proof_command(state));
+    println!(len(newsletter_proof_step([], "bad", 0.0)));
+    println!(newsletter_proof_command(newsletter_proof_step(newsletter_proof_start(), "unrecognized", 0.0)));
+    println!(len(newsletter_proof_replay(args_new(), [1])));
+    let mut events = args_new();
+    events = args_push(events, "render");
+    events = args_push(events, "confirm");
+    events = args_push(events, "edit");
+    events = args_push(events, "confirm");
+    events = args_push(events, "dispatch");
+    println!(newsletter_proof_command(newsletter_proof_replay(events, [1, 1, 2, 2, 2])));
+    let branch_0 = newsletter_proof_step([0, 0, 0], "render", 1.0);
+    println!(at(branch_0, 0) == 1.0 && at(branch_0, 1) == 1.0 && newsletter_proof_command(branch_0) == "send_test");
+    let branch_1 = newsletter_proof_step([1, 0, 0], "edit", 1.0);
+    println!(at(branch_1, 0) == 1.0 && at(branch_1, 1) == 1.0 && newsletter_proof_command(branch_1) == "resend_test");
+    let branch_2 = newsletter_proof_step([1, 0, 0], "confirm", 0.0);
+    println!(at(branch_2, 0) == 2.0 && at(branch_2, 1) == 0.0 && newsletter_proof_command(branch_2) == "allow_send");
+    let branch_3 = newsletter_proof_step([2, 0, 0], "edit", 1.0);
+    println!(at(branch_3, 0) == 1.0 && at(branch_3, 1) == 1.0 && newsletter_proof_command(branch_3) == "resend_test");
+    let branch_4 = newsletter_proof_step([2, 0, 0], "dispatch", 0.0);
+    println!(at(branch_4, 0) == 3.0 && at(branch_4, 1) == 0.0 && newsletter_proof_command(branch_4) == "send_issue");
+}

@@ -1,0 +1,28 @@
+{
+  "name": "blyx-newsletter-proof",
+  "displayName": "Newsletter Proof for Blyx",
+  "publisher": "RahulChaube",
+  "version": "0.1.1",
+  "description": "Invalidate a newsletter proof after a revision and bind the send request to the approved proof.",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "icon": "icon.png",
+  "homepage": "https://nest.blyx-lang.space/packages/newsletter_proof.html",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rahulchaube1/blyx-newsletter-proof.git"
+  },
+  "contributes": {
+    "snippets": [
+      {
+        "language": "blyx",
+        "path": "./snippets.json"
+      }
+    ]
+  }
+}

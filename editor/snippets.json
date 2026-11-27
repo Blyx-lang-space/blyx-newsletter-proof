@@ -1,0 +1,27 @@
+{
+  "newsletter_proof_start": {
+    "prefix": "newsletter_proof_start",
+    "body": "newsletter_proof_start()",
+    "description": "Newsletter Proof \u00b7 Invalidate a newsletter proof after a revision and bind the send request to the approved proof."
+  },
+  "newsletter_proof_step": {
+    "prefix": "newsletter_proof_step",
+    "body": "newsletter_proof_step(${1:snapshot}, ${2:event}, ${3:value})",
+    "description": "Newsletter Proof \u00b7 Invalidate a newsletter proof after a revision and bind the send request to the approved proof."
+  },
+  "newsletter_proof_command": {
+    "prefix": "newsletter_proof_command",
+    "body": "newsletter_proof_command(${1:snapshot})",
+    "description": "Newsletter Proof \u00b7 Invalidate a newsletter proof after a revision and bind the send request to the approved proof."
+  },
+  "newsletter_proof_replay": {
+    "prefix": "newsletter_proof_replay",
+    "body": "newsletter_proof_replay(${1:events}, ${2:values})",
+    "description": "Newsletter Proof \u00b7 Invalidate a newsletter proof after a revision and bind the send request to the approved proof."
+  },
+  "Import newsletter_proof": {
+    "prefix": "use_newsletter_proof",
+    "body": "use vendor::newsletter_proof::newsletter_proof;",
+    "description": "Import the installed Newsletter Proof module"
+  }
+}
