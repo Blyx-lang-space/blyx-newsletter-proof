@@ -2,7 +2,7 @@
   "name": "blyx-newsletter-proof",
   "displayName": "Newsletter Proof for Blyx",
   "publisher": "RahulChaube",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Invalidate a newsletter proof after a revision and bind the send request to the approved proof.",
   "license": "MIT",
   "engines": {

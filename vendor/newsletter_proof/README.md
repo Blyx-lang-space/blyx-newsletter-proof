@@ -2,7 +2,9 @@
 
 Invalidate a newsletter proof after a revision and bind the send request to the approved proof.
 
-Publishing and collaboration · framework · 0.1.1
+Publishing and collaboration · framework · 0.1.2
+
+Framework bird: Atlantic puffin.
 
 ## Drive the workflow
 
@@ -31,10 +33,10 @@ blyxc native-run main.blyx -- render 1 confirm 1 edit 2 confirm 2 dispatch 2
 ## Try the published project
 
 ```sh
-nest demo newsletter_proof@0.1.1
+nest demo newsletter_proof@0.1.2
 blyxc native-run newsletter_proof-demo/main.blyx
 ```
 
-Install with `nest add newsletter_proof@0.1.1` and import `vendor::newsletter_proof::newsletter_proof`.
+Install with `nest add newsletter_proof@0.1.2` and import `vendor::newsletter_proof::newsletter_proof`.
 
 Maintained by Rahul Chaube. [Blyx](https://www.blyx-lang.space) · [GitHub](https://github.com/Rahulchaube1) · [LinkedIn](https://www.linkedin.com/in/rahulchaube1) · [Sponsor](https://github.com/sponsors/Rahulchaube1)
