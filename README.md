@@ -8,6 +8,9 @@ Publishing and collaboration · framework · 0.1.2
 
 Framework bird: Atlantic puffin.
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-newsletter-proof](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-newsletter-proof.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-newsletter-proof)
+
 ## Drive the workflow
 
 Start with `newsletter_proof_start()`. For each event call `newsletter_proof_step(snapshot, event, value)`, persist the returned snapshot, and dispatch `newsletter_proof_command(snapshot)` to your application’s adapter. The host owns I/O, event ordering, duplicate detection and durable command delivery. A matching event produces one command. Rejected events retain the phase and saved quantity. An invalid snapshot yields an empty vector.
