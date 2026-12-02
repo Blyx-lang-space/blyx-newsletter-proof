@@ -1,0 +1,14 @@
+use std::cli;
+use std::text;
+use verification;
+
+fn main() {
+    let failed = newsletter_proof_verify_install();
+    if failed != 0 {
+        stderr_line("newsletter_proof: installation check failed");
+        stderr_line(int_text(failed));
+        stderr_line(newsletter_proof_check_name(failed));
+        process_exit(1);
+    }
+    println!("newsletter_proof: installation checks passed");
+}

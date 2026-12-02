@@ -4,7 +4,7 @@
 
 Invalidate a newsletter proof after a revision and bind the send request to the approved proof.
 
-Publishing and collaboration · framework · 0.1.2
+Publishing and collaboration · framework · 0.1.3
 
 Framework bird: Atlantic puffin.
 
@@ -49,3 +49,20 @@ blyxc native-run newsletter_proof-demo/main.blyx
 Install with `nest add newsletter_proof@0.1.2` and import `vendor::newsletter_proof::newsletter_proof`.
 
 Maintained by Rahul Chaube. [Blyx](https://www.blyx-lang.space) · [GitHub](https://github.com/Rahulchaube1) · [LinkedIn](https://www.linkedin.com/in/rahulchaube1) · [Sponsor](https://github.com/sponsors/Rahulchaube1)
+
+<!-- blyx-installation-check -->
+## Check the installation
+
+After extracting the Nest archive, run this command from the directory containing `vendor/`. The check uses the Blyx 0.2.3 general native toolchain.
+
+```sh
+blyxc native-run vendor/newsletter_proof/verify_install.blyx
+```
+
+On success it prints `newsletter_proof: installation checks passed` and exits with status 0. A failure prints its check number and description on standard error and exits with status 1. The cases exercise the package's state transitions, rejected inputs and replay.
+
+To call the 15 checks from your own Blyx test program, import `vendor::newsletter_proof::verification` and call `newsletter_proof_verify_install()`. The function returns zero on success or the first failed check number. Pass the number to `newsletter_proof_check_name(code)` to retrieve the description.
+
+The [Blyx framework editor source](https://github.com/Rahulchaube1/blyxxxx/tree/framework-editors-2026.12/editors/frameworks) also documents the editor editions.
+
+<!-- /blyx-installation-check -->
