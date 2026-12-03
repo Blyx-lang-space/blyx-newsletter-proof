@@ -1,0 +1,13 @@
+use std::cli;
+use newsletter_proof;
+use batch;
+
+fn main() {
+    let first = newsletter_proof_replay_chunk(newsletter_proof_start(), args_push(args_push(args_new(), "render"), "unrecognized"), [1.0, 0]);
+    let checkpoint = newsletter_proof_resume(first);
+    let tail = newsletter_proof_replay_chunk(checkpoint, args_push(args_push(args_push(args_push(args_new(), "confirm"), "edit"), "confirm"), "dispatch"), [1.0, 2.0, 2.0, 2.0]);
+    println!("Accepted events before retry");
+    println!(at(first, 1));
+    println!(newsletter_proof_command(checkpoint));
+    println!(newsletter_proof_command(newsletter_proof_resume(tail)));
+}
